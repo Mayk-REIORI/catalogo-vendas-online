@@ -1,5 +1,7 @@
 # Catálogo de Vendas Online
 
+![Tela do catalogo](catalogo.png)
+
 Aplicativo para apresentar produtos e facilitar as vendas pela internet.
 
 ## Descrição
